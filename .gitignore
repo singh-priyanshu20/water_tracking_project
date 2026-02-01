@@ -1,0 +1,13 @@
+app.log
+water_env/
+*.log 
+.env 
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.env.local
+.env.*.local
+.DS_Store
+water_tracker.db
+
