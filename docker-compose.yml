@@ -1,0 +1,24 @@
+services:
+  # Name of our service
+  water-app:
+    # Build the image from the Dockerfile in the current directory (.)
+    build: .
+
+    # Name the container so it's easy to find later
+    container_name: water_tracker_container
+
+    # Port Mapping: "Host Port : Container Port"
+    # Map port 8501 on your PC to port 8501 inside the container
+    ports:
+      - "8501:8501"
+
+    # Volumes: The Magic Link
+    # This syncs your current folder (.) to /app inside the container.
+    # If you change a file on your PC, it updates in the container immediately!
+    volumes:
+      - .:/app
+
+    # Environment Variables
+    # Pass your API key safely (make sure it's in your .env file)
+    env_file:
+      - .env

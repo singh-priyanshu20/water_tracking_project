@@ -1,0 +1,14 @@
+# Ignore the virtual environment folder
+water_env/
+env/
+venv/
+
+# Ignore git history
+.git/
+
+# Ignore cached python files
+__pycache__/
+*.pyc
+
+# Ignore local database (we will start fresh or mount it later)
+water_tracker.db
