@@ -24,6 +24,3 @@ Provide a hydration status and suggest if they need to drink more water.
         return response.content
 
 
-if __name__ == "__main__":
-    agent = WaterIntakeAgent()
-    print(agent.analyze_intake(1000))
