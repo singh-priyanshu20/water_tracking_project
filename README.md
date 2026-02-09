@@ -98,4 +98,4 @@ Water_Tracking_Project/
 
 ---
 
-Made with 💙 by [Your Name]
+Made with 💙 by Priyanshu Singh
