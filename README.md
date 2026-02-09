@@ -76,17 +76,6 @@ Water_Tracking_Project/
 ├── requirements.txt   # Python dependencies
 └── .env               # API Keys (Not shared)
 ```
-
----
-
-## 🐛 Troubleshooting
-
-**"Streamlit is running but I can't access it!"**
-- If you are on Windows, make sure to use `http://localhost:8501`, NOT `http://0.0.0.0:8501`.
-
-**"Docker API Error / 500 Error"**
-- Restart Docker Desktop. This solves 90% of issues on Windows.
-
 ---
 
 ## 🔮 Future Roadmap
